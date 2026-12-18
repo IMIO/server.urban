@@ -6,7 +6,14 @@ Changes
 2.9.41 (unreleased)
 -------------------
 
-- Nothing changed yet.
+- Products.urban 2.9.37 (2026-12-18)
+
+    Bug fixes:
+
+    - Fix INoticeSettings url registry
+      [jchandelle] (URB-3940)
+    - Add `urban.events` and `urban.schedule` as profile dependencies
+      [daggelpop] (URB-3942)
 
 
 2.9.40 (2026-12-17)
