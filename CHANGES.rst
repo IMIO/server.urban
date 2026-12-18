@@ -6,7 +6,148 @@ Changes
 3.0.0b17 (unreleased)
 ---------------------
 
-- Nothing changed yet.
+- Products.urban 3.0.0b22 (2026-12-18)
+
+    New features:
+
+    - Port changes from version 2.9.33 to 2.9.37
+      [mpeeters] (URB-3913)
+
+    Bug fixes:
+
+    - Add missing file from cherrypick
+      [jchandelle] (SUP-51567)
+
+- plonetheme.imioapps 2.71 (2026-12-15)
+
+    - URB-3780: Add icons for Article 65 and Misc Demand Environment
+      [daggelpop]
+
+- plonetheme.imioapps 2.70 (2026-11-26)
+
+    - Renamed `concatenate-annexes-batch-action` button icon style to
+      `export-pdf-batch-action` as the batch action was renamed in `imio.annex`.
+      [gbastien]
+
+- plonetheme.imioapps 2.69 (2026-11-19)
+
+    - Highlight with a light yellow background the label (`label.horizontal`)
+      of a field targeted by an anchor (`#form-widgets-x` or `#formfield-form-widgets-x`).
+      [gbastien]
+
+- plonetheme.imioapps 2.68 (2026-11-17)
+
+    - `plonemeetingskin`: do not add the `backTo` icon to the `backTo_validated_from_waiting_advices`
+      WF action button as it is actually validating the item.
+      [gbastien]
+
+- plonetheme.imioapps 2.67 (2026-11-16)
+
+    - Use same icon as `download-annexes-batch-action` for the
+      `download-elements-annexes-batch-action` (download annexes of selected elements
+      as a Zip file from a dashboard).
+      [gbastien]
+    - Moved the `imio.annex` orderable checkbox widget (`orderable_checkbox_widget`)
+      CSS from `Products.PloneMeeting` and added odd/even background colors to
+      the options.
+      [gbastien]
+
+- plonetheme.imioapps 2.66 (2026-08-24)
+
+    - Color state of esign session in `orange` when `errored` or `refused` and
+      in `grey` when `finalized`.
+      [gbastien]
+
+- plonetheme.imioapps 2.65 (2026-06-18)
+
+    - PARAF-476: added styles for `span.signer-not-signed`, `span.signer-signed`
+      and `span.signer-refused`.
+      [gbastien]
+
+- plonetheme.imioapps 2.64 (2026-05-29)
+
+    - PARAF-445: Add style for the 'draft_full' state.
+      [sgeulette]
+    - Use help cursor for `question-circle icon` in  `@@parapheo` quick look column.
+      [gbastien]
+
+- urban.events 1.0.6 (2026-12-17)
+
+    New features:
+
+    - Import Misc Demand Environment events
+      [daggelpop] (URB-3670)
+    - Add ordering for event configs for Article 65
+      [daggelpop] (URB-3779)
+    - Add function to fix description null value in JSON
+      [jchandelle] (URB-3805)
+    - Add here/mayAddTransferOfLicenceEvent TAL condition on cession event configs
+      and add the missing codt_uniquelicence event configs in the Liege profile
+      [WBoudabous] (URB-3826)
+    - Refactor event config import in upgrade steps into a shared install_event_configs method
+      Add appeal event configs (depot, accuse de reception, affichage, analyse, avis de la CAR, renonciation) for all CODT and environmental licences, and set the decision of appeal marker on recourse decision events
+      [WBoudabous] (URB-3874)
+
+    Bug fixes:
+
+    - Replace null description in event configs
+      [daggelpop] (URB-3767)
+    - Change `description` value to empty string
+      Fix event import function
+      [jchandelle] (URB-3805)
+    - Translate the abandon register modification event config title
+      [WBoudabous] (URB-3914)
+
+- urban.events 1.0.5 (2026-11-26)
+
+    New features:
+
+    - Fix empty RichText description on imported event configs and add an upgrade step to fix existing ones
+      [WBoudabous] (URB-3568)
+    - Add the modification registry decision event config for unique, unique bordering and environmental (class 1 and 2) licences, used by the DECISION_REGISTRE_COMMUNE notice notification
+      [WBoudabous] (URB-3674)
+    - Add abandon register modification event config
+      [WBoudabous] (URB-3676)
+    - Add the provision of security event config for unique, unique bordering and environmental (class 1 and 2) licences
+      [WBoudabous] (URB-3678)
+    - Add event configs for Article 65
+      [daggelpop] (URB-3779)
+
+- urban.restapi 1.0.0b6 (2024-02-08)
+
+    - Fix endpoint address for fail street code search [MURBFMAA-20]
+      [jchandelle]
+
+- urban.restapi 1.0.0b5 (2024-02-05)
+
+    - Add possibility to search street with code in @address
+      [jchandelle]
+
+- urban.restapi 1.0.0b4 (2023-11-06)
+
+    - Fix street search to include disable street
+      [jchandelle]
+
+- urban.schedule 1.0.5 (2026-12-17)
+
+    Bug fixes:
+
+    - Add creation conditions to the transfer in progress and provision of security in progress tasks so they are only created when the related event exists.
+      [WBoudabous] (URB-3876)
+
+- urban.schedule 1.0.4 (2026-11-26)
+
+    New features:
+
+    - Add start and end conditions for the provision of security task.
+      [WBoudabous] (URB-3678)
+
+- urban.vocabulary 1.0a3 (2025-02-07)
+
+    Bug fixes:
+
+    - Fix urban vocabularies following configuration order
+      [WBoudabous] (SUP-41929)
 
 
 3.0.0b16 (2026-11-19)
